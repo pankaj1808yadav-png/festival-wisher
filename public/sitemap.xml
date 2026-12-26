@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://christmas-magic.netlify.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/festivals</loc><priority>0.9</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/festivals/christmas</loc><priority>0.9</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/festivals/new-year</loc><priority>0.8</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/festivals/diwali</loc><priority>0.8</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/festivals/holi</loc><priority>0.8</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/festivals/raksha-bandhan</loc><priority>0.7</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/festivals/eid</loc><priority>0.7</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/festivals/valentines-day</loc><priority>0.7</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/festivals/halloween</loc><priority>0.7</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/festivals/independence-day</loc><priority>0.7</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/festivals/other-festivals</loc><priority>0.7</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/stories</loc><priority>0.9</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/articles</loc><priority>0.9</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/wishes</loc><priority>0.9</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/upcoming</loc><priority>0.9</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/cards</loc><priority>0.9</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/ideas</loc><priority>0.8</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/games</loc><priority>0.9</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/surprises</loc><priority>0.9</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/about</loc><priority>0.6</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/contact</loc><priority>0.6</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/privacy-policy</loc><priority>0.5</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/terms</loc><priority>0.5</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/disclaimer</loc><priority>0.5</priority></url>
+  <url><loc>https://christmas-magic.netlify.app/cookie-policy</loc><priority>0.5</priority></url>
+</urlset>

@@ -1,0 +1,192 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-page: #f7f4ee;
+  --bg-surface: #ffffff;
+  --bg-elevated: #efeae0;
+  --text-primary: #14221a;
+  --text-secondary: #43574b;
+  --border-subtle: rgba(20, 34, 26, 0.12);
+  --border-accent: rgba(180, 120, 10, 0.3);
+  --accent-red: #dc2626;
+  --accent-gold: #b45309;
+}
+
+.dark {
+  --bg-page: #060d09;
+  --bg-surface: #0e1e15;
+  --bg-elevated: #142a1e;
+  --text-primary: #f8f5ee;
+  --text-secondary: #c2d1c5;
+  --border-subtle: rgba(248, 245, 238, 0.12);
+  --border-accent: rgba(234, 179, 8, 0.25);
+  --accent-red: #dc2626;
+  --accent-gold: #eab308;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fraunces', 'Noto Sans Devanagari', Georgia, serif;
+  }
+
+  .font-score {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Santa funny comic entrance */
+@keyframes santa-entrance {
+  0% {
+    opacity: 0;
+    transform: translate3d(-110%, 30px, 0) rotate(-14deg) scale(0.75);
+  }
+  58% {
+    opacity: 1;
+    transform: translate3d(14px, -16px, 0) rotate(6deg) scale(1.06);
+  }
+  78% {
+    transform: translate3d(-6px, 6px, 0) rotate(-3deg) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes santa-idle {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-1.5deg); }
+  50% { transform: translate3d(0, -10px, 0) rotate(1.5deg); }
+}
+
+@keyframes santa-laugh {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1) rotate(0deg); }
+  20% { transform: translate3d(0, -12px, 0) scale(1.05) rotate(-4deg); }
+  40% { transform: translate3d(0, -4px, 0) scale(1.03) rotate(4deg); }
+  60% { transform: translate3d(0, -10px, 0) scale(1.05) rotate(-3deg); }
+  80% { transform: translate3d(0, -2px, 0) scale(1.02) rotate(2deg); }
+}
+
+@keyframes bubble-pop {
+  0% { opacity: 0; transform: translate3d(0, 12px, 0) scale(0.86); }
+  65% { opacity: 1; transform: translate3d(0, -3px, 0) scale(1.03); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes gift-wobble {
+  0%, 100% { transform: rotate(0deg) scale(1); }
+  15% { transform: rotate(-7deg) scale(1.04); }
+  30% { transform: rotate(7deg) scale(1.06); }
+  45% { transform: rotate(-6deg) scale(1.04); }
+  60% { transform: rotate(6deg) scale(1.05); }
+  75% { transform: rotate(-3deg) scale(1.02); }
+}
+
+@keyframes gift-idle {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(0, -5px, 0) scale(1.015); }
+}
+
+@keyframes lid-pop {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg); opacity: 1; }
+  40% { transform: translate3d(18px, -74px, 0) rotate(26deg); opacity: 1; }
+  100% { transform: translate3d(76px, -118px, 0) rotate(52deg) scale(0.75); opacity: 0; }
+}
+
+@keyframes twinkle-bulb {
+  0%, 100% { opacity: 0.55; transform: scale(0.9); }
+  50% { opacity: 1; transform: scale(1.18); }
+}
+
+@keyframes particle-burst {
+  0% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+  100% { opacity: 0; transform: translate3d(var(--tx), var(--ty), 0) scale(0.35) rotate(var(--rot)); }
+}
+
+@keyframes reveal-card {
+  0% { opacity: 0; transform: translate3d(0, 26px, 0) scale(0.92); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+.animate-santa-entrance { animation: santa-entrance 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.animate-santa-idle { animation: santa-idle 3.6s ease-in-out infinite; }
+.animate-santa-laugh { animation: santa-laugh 0.65s ease-in-out; }
+.animate-bubble-pop { animation: bubble-pop 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.animate-gift-idle { animation: gift-idle 2.8s ease-in-out infinite; }
+.animate-gift-wobble { animation: gift-wobble 0.65s ease-in-out infinite; }
+.animate-lid-pop { animation: lid-pop 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.animate-reveal-card { animation: reveal-card 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.animate-twinkle { animation: twinkle-bulb 2.4s ease-in-out infinite; }
+.animate-particle { animation: particle-burst 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+
+.blend-mask-soft {
+  -webkit-mask-image: radial-gradient(ellipse 68% 74% at 50% 50%, black 52%, transparent 94%);
+  mask-image: radial-gradient(ellipse 68% 74% at 50% 50%, black 52%, transparent 94%);
+}
+
+.blend-mask-tree {
+  -webkit-mask-image: radial-gradient(ellipse 74% 86% at 50% 54%, black 56%, transparent 95%);
+  mask-image: radial-gradient(ellipse 74% 86% at 50% 54%, black 56%, transparent 95%);
+}
+
+@keyframes ambient-fall {
+  0% { transform: translate3d(0, -10px, 0) rotate(0deg); }
+  100% { transform: translate3d(24px, 105vh, 0) rotate(180deg); }
+}
+
+@keyframes ambient-float {
+  0% { transform: translate3d(0, 10px, 0) scale(0.9); opacity: 0; }
+  20% { opacity: 0.55; }
+  80% { opacity: 0.4; }
+  100% { transform: translate3d(-16px, -95vh, 0) scale(1.15); opacity: 0; }
+}
+
+@keyframes ambient-twinkle {
+  0%, 100% { opacity: 0.15; transform: scale(0.65); }
+  50% { opacity: 0.85; transform: scale(1.35); }
+}
+
+.animate-ambient-fall { animation: ambient-fall 10s linear infinite; will-change: transform; }
+.animate-ambient-float { animation: ambient-float 11s ease-in-out infinite; will-change: transform, opacity; }
+.animate-ambient-twinkle { animation: ambient-twinkle 2.8s ease-in-out infinite; will-change: transform, opacity; }
+
+.festival-bg-page { background-color: var(--fest-bg-page, var(--bg-page)); }
+.festival-bg-surface { background-color: var(--fest-bg-surface, var(--bg-surface)); }
+.festival-bg-header { background-color: var(--fest-header-bg, var(--bg-page)); }
+.festival-bg-footer { background-color: var(--fest-footer-bg, var(--bg-elevated)); }
+.festival-accent-bg { background-color: var(--fest-accent, var(--accent-red)); }
+.festival-accent-text { color: var(--fest-accent, var(--accent-red)); }
+.festival-secondary-text { color: var(--fest-secondary, var(--accent-gold)); }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-santa-entrance,
+  .animate-santa-idle,
+  .animate-santa-laugh,
+  .animate-bubble-pop,
+  .animate-gift-idle,
+  .animate-gift-wobble,
+  .animate-lid-pop,
+  .animate-reveal-card,
+  .animate-twinkle,
+  .animate-particle,
+  .animate-ambient-fall,
+  .animate-ambient-float,
+  .animate-ambient-twinkle {
+    animation: none !important;
+    transition: none !important;
+  }
+}
